@@ -81,6 +81,6 @@ F.e('Player, GameObject, Twoway')
 
 Compile, bundle and serve _index.html_ using _parcel_
 ```bash
-yarn parcel index.html
+yarn parcel index.html --open
 ```
-Open up a browser at `http://localhost:1234` and enjoy!
+Enjoy!
